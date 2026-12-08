@@ -1,1 +1,41 @@
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Refrigerant Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Refrigerant Superheat and Subcooling Calculator</h1>
+  <p>By Ethan Dunbar</p>
+  <form id="calculatorForm">
+    <label for="refType">Refrigerant Type</label>
+	<select id="refType" name="refType" required>
+  		<option value="1">R-22</option>
+  		<option value="2">R-410A</option>
+  		<option value="3">R-134a</option>
+  		<option value="4">R-404A</option>
+ 	 	<option value="5">R-407C</option>
+	</select>
+    
+    <label for="liquidLinePress">Liquid Line Pressure</label>
+    <input type="number" id="liquidLinePress" name="liquidLinePress" step="0.000000000001" required>
+    
+    <label for="liquidLineTemp">Liquid Line Temperature</label>
+    <input type="number" id="liquidLineTemp" name="liquidLineTemp" step="0.000000000001" required>
+    
+    <label for="vaporLinePress">Vapor Line Pressure</label>
+    <input type="number" id="vaporLinePress" name="vaporLinePress" step="0.000000000001" required>
+    
+    <label for="vaporLineTemp">Vapor Line Temperature</label>
+    <input type="number" id="vaporLineTemp" name="vaporLineTemp" step="0.000000000001" required>
+    
+    <button type="submit">Calculate</button>
+  </form>
+  
+  <div id="results"></div>
+  
+  <script src="script.js"></script>
+</body>
+</html>
