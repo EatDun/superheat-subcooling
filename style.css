@@ -1,1 +1,50 @@
+body {
+  margin: 20px;
+  background-color: black;
+  line-height: 1.6; /* Adjust line spacing for the entire document */
+}
 
+h1 {
+  color: #00FF00;
+  font-family: "Courier New", Courier, monospace;
+  margin-bottom: 20px; /* Add space below the heading */
+}
+
+p {
+  color: #00FF00;
+  font-family: "Courier New", Courier, monospace;
+  margin-bottom: 20px; /* Add space below paragraphs */
+}
+
+form {
+  color: #00FF00;
+  font-family: "Courier New", Courier, monospace;
+  text-align: left;
+  margin: 0;
+  max-width: 300px; /* Adjust the maximum width as needed */
+  padding: 10px; /* Add padding inside the form */
+  margin-bottom: 20px; /* Add space below the form */
+}
+
+form label {
+  display: block;
+  margin-bottom: 10px; /* Space between label and input */
+}
+
+form input {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px; /* Space between input boxes */
+  background-color: black;
+  color: #00FF00;
+  border: 1px solid #00FF00;
+  font-family: "Courier New", Courier, monospace;
+}
+
+div {
+  color: #00FF00;
+  font-family: "Courier New", Courier, monospace;
+  margin-bottom: 20px; /* Add space below div elements */
+  padding: 10px; /* Add padding inside div elements */
+}
